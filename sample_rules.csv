@@ -1,0 +1,5 @@
+
+name,src,dst,service,action
+rule1,any,10.0.0.0/24,any,allow
+rule2,10.0.0.0/24,192.168.1.0/24,https,allow
+rule3,10.0.0.0/24,192.168.1.0/24,https,allow
